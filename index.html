@@ -1,0 +1,48 @@
+<!DOCTYPE html>
+<html lang="id">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+<title>Inventaris Rawat Inap · RSUD Kabupaten Bekasi</title>
+<meta name="description" content="Inventaris alat Instalasi Rawat Inap: kartu inventaris ruangan, catatan penggunaan per sif, peminjaman, kerusakan, dan kalibrasi.">
+<meta name="theme-color" content="#F6F6F7">
+<meta name="robots" content="noindex">
+<meta name="apple-mobile-web-app-capable" content="yes">
+<meta name="apple-mobile-web-app-title" content="Inventaris RI">
+<link rel="manifest" href="manifest.json">
+<link rel="icon" type="image/png" href="img/ikon-192.png">
+<link rel="apple-touch-icon" href="img/apple-touch-icon.png">
+<link rel="preconnect" href="https://script.google.com" crossorigin>
+<link rel="preconnect" href="https://script.googleusercontent.com" crossorigin>
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Plus+Jakarta+Sans:wght@400;500;600;700;800&display=swap" media="print" onload="this.media='all'">
+<link rel="stylesheet" href="css/style.css?v=1.1.1">
+<script>
+  /* Tema dipasang sebelum halaman tergambar agar tidak berkedip */
+  (function () { try { var t = JSON.parse(localStorage.getItem('inv_tema') || 'null'); if (!t && window.matchMedia && matchMedia('(prefers-color-scheme: dark)').matches) t = 'dark'; if (t) document.documentElement.setAttribute('data-theme', t); } catch (e) { } })();
+</script>
+</head>
+<body>
+<div id="muat" aria-hidden="true"></div>
+<div id="app"><main class="layar"><div style="display:grid;gap:14px;place-items:center;color:#6B6B76;font-family:system-ui,sans-serif"><b style="color:inherit">Inventaris Rawat Inap</b><span>Memuat…</span></div></main></div>
+<noscript><p style="padding:24px;font-family:system-ui,sans-serif">Aplikasi ini membutuhkan JavaScript. Aktifkan JavaScript di browser Anda.</p></noscript>
+<script src="js/config.js?v=1.1.1" defer></script>
+<script src="js/ikon.js?v=1.1.1" defer></script>
+<script src="js/qr.js?v=1.1.1" defer></script>
+<script src="js/inti.js?v=1.1.1" defer></script>
+<script src="js/ui.js?v=1.1.1" defer></script>
+<script src="js/aksi.js?v=1.1.1" defer></script>
+<script src="js/hal-dash.js?v=1.1.1" defer></script>
+<script src="js/hal-inv.js?v=1.1.1" defer></script>
+<script src="js/hal-use.js?v=1.1.1" defer></script>
+<script src="js/hal-pinjam.js?v=1.1.1" defer></script>
+<script src="js/hal-rusak.js?v=1.1.1" defer></script>
+<script src="js/hal-kal.js?v=1.1.1" defer></script>
+<script src="js/hal-lap.js?v=1.1.1" defer></script>
+<script src="js/hal-set.js?v=1.1.1" defer></script>
+<script src="js/hal-alat.js?v=1.1.1" defer></script>
+<script src="js/masuk.js?v=1.1.1" defer></script>
+<script src="js/main.js?v=1.1.1" defer></script>
+</body>
+</html>

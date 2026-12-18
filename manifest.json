@@ -1,0 +1,19 @@
+{
+  "name": "Inventaris Rawat Inap · RSUD Kabupaten Bekasi",
+  "short_name": "Inventaris RI",
+  "description": "Inventaris alat, catatan penggunaan per sif, peminjaman, kerusakan, dan kalibrasi Instalasi Rawat Inap.",
+  "lang": "id",
+  "start_url": "./#/",
+  "scope": "./",
+  "display": "standalone",
+  "orientation": "any",
+  "background_color": "#F6F6F7",
+  "theme_color": "#F6F6F7",
+  "icons": [
+    { "src": "img/ikon-192.png", "sizes": "192x192", "type": "image/png", "purpose": "any maskable" },
+    { "src": "img/ikon-512.png", "sizes": "512x512", "type": "image/png", "purpose": "any maskable" }
+  ],
+  "shortcuts": [
+    { "name": "Pindai QR", "url": "./#/use", "icons": [{ "src": "img/ikon-192.png", "sizes": "192x192" }] }
+  ]
+}
